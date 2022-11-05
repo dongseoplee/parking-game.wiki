@@ -7,8 +7,9 @@ You can practice parking from three perspectives.
 ## Background of project
 In the case of parking, it is difficult to find a practice space and practice due to the risk of accidents.
 
-## Expectaion
-주차 연습에 다양한 시점으로 가능
+## Expectation
+Beginner drivers can learn and learn various parking methods in advance by practicing parallel parking, front and rear parking in advance.
+I think it's possible to relieve the psychological fear of parking because it's done through a game.
 
 
 ## Tech Stack
