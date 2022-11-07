@@ -11,6 +11,9 @@ In the case of parking, it is difficult to find a practice space and practice du
 Beginner drivers can learn and learn various parking methods in advance by practicing parallel parking, front and rear parking in advance.
 I think it's possible to relieve the psychological fear of parking because it's done through a game.
 
+## Start the game by running start.html
+## Keyboard input is in English only. (Camera, Parking button)
+## Please check your keyboard input.
 
 ## Tech Stack
 * Cannon.js
